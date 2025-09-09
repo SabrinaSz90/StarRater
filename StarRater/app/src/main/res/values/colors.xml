@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="roxo1">#CFAEFD</color>
+    <color name="roxo2">#B595D1</color>
+    <color name="roxo3">#673AB7</color>
+    <color name="roxo4">#9C27B0</color>
+
+
+    <color name="red_error">#F44336</color>
+
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#121212</color>
+</resources>
+
