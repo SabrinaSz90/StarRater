@@ -1,11 +1,3 @@
-# Exemplos de Widgets Android - Programação para Dispositivos Móveis
-
-### Universidade Federal de Rondônia (UNIR) - Curso de Ciência da Computação
-**Disciplina:** Programação para Dispositivos Móveis  
-**Professor:** Dr. Lucas Marques da Cunha
-
----
-
 ## Sobre o Projeto
 
 Este repositório contém o código-fonte desenvolvido em aula para demonstrar o uso e a manipulação dos principais componentes de interface (Widgets) do Android. O projeto serve como um guia prático e um laboratório para estudantes da disciplina, abordando desde elementos básicos de texto e botões até componentes mais complexos como barras de progresso e listas suspensas.
@@ -35,16 +27,12 @@ O código no arquivo `MainActivity.java` demonstra a implementação e manipula�
 
 Para executar este projeto, siga os passos abaixo:
 
-1.  **Clone o repositório:**
-    ```bash
-    git clone [[https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/lucasmarquesc/Widgets.git)]
-    ```
-2.  **Abra no Android Studio:**
+1.  **Abra no Android Studio:**
     * Inicie o Android Studio.
     * Selecione "Open an existing project" e navegue até a pasta do projeto clonado.
-3.  **Sincronize o Gradle:**
+2.  **Sincronize o Gradle:**
     * Aguarde o Android Studio sincronizar e construir o projeto automaticamente.
-4.  **Execute o App:**
+3.  **Execute o App:**
     * Selecione um emulador ou conecte um dispositivo físico.
     * Clique no botão "Run" (▶️) para compilar e instalar o aplicativo.
 
